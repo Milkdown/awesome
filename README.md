@@ -130,6 +130,7 @@ All official packages live in the [Milkdown monorepo](https://github.com/Milkdow
 - [@ezone-devops/milkdown-plugin-directive-fallback](https://www.npmjs.com/package/@ezone-devops/milkdown-plugin-directive-fallback) - Renders every directive as text, which avoids parse errors when using remark-directive.
 - [@star-dancer/milkdown](https://www.npmjs.com/package/@star-dancer/milkdown) - Angular integration.
 - [coditor](https://github.com/jiannei/coditor) - A collection of unofficial plugins, including placeholder, Shiki and a remote uploader.
+- [AI detector](https://github.com/assetfeed/ai-detector-plugins/tree/main/packages/milkdown) - Plugin that checks English text for likely AI-written passages and marks them beside the text, using a ProseMirror plugin view, without changing the document.
 - [milkdown-lab](https://github.com/enpitsuLin/milkdown-lab) - A collection of unofficial plugins, including [split editing](https://www.npmjs.com/package/@milkdown-lab/plugin-split-editing). _(archived)_
 
 > Some community plugins were written for Milkdown v6 or earlier v7 releases. Check compatibility before using them.
