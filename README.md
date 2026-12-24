@@ -126,6 +126,7 @@ All official packages live in the [Milkdown monorepo](https://github.com/Milkdow
 - [milkdown-mentions-plugin](https://github.com/zgrybus/milkdown-mentions-plugin) - Mention people and turn the mentions into links.
 - [milkdown-plugin-image-picker](https://github.com/LittleSound/milkdown-plugin-image-picker) - Select and upload images from a file picker.
 - [milkdown-plugin-placeholder](https://github.com/HexMox/milkdown-plugin-placeholder) - 🌈 A placeholder plugin.
+- [milkdown-plugin-plandalf](https://github.com/plandalf/milkdown-plugin-plandalf) - Buy button, inline checkout and deadline timer blocks, saved in Markdown as leaf directives.
 - [milkdown-plugin-shiki](https://www.npmjs.com/package/milkdown-plugin-shiki) - Code block highlighting with [Shiki](https://shiki.style/).
 - [@ezone-devops/milkdown-plugin-directive-fallback](https://www.npmjs.com/package/@ezone-devops/milkdown-plugin-directive-fallback) - Renders every directive as text, which avoids parse errors when using remark-directive.
 - [@star-dancer/milkdown](https://www.npmjs.com/package/@star-dancer/milkdown) - Angular integration.
