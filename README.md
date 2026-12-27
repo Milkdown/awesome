@@ -26,57 +26,20 @@
 
 ## Contents
 
-- [Official Packages](#official-packages)
+- [Getting Started](#getting-started)
 - [Who's Using Milkdown](#whos-using-milkdown)
   - [Notable Organizations](#notable-organizations)
   - [More Projects](#more-projects)
 - [Community Plugins & Integrations](#community-plugins--integrations)
 - [Contributing](#contributing)
 
-## Official Packages
+## Getting Started
 
-All official packages live in the [Milkdown monorepo](https://github.com/Milkdown/milkdown/tree/main/packages).
+- [@milkdown/crepe](https://www.npmjs.com/package/@milkdown/crepe) - Ready-to-use editor with toolbar, slash menu, tables, LaTeX and more. Start here.
+- [@milkdown/kit](https://www.npmjs.com/package/@milkdown/kit) - An all-in-one package that re-exports core, presets, plugins and components.
+- [@milkdown/react](https://www.npmjs.com/package/@milkdown/react) / [@milkdown/vue](https://www.npmjs.com/package/@milkdown/vue) - React and Vue integrations.
 
-### Getting Started
-
-| name                                                             | description                                                                      |
-| :--------------------------------------------------------------- | :------------------------------------------------------------------------------- |
-| [@milkdown/crepe](https://www.npmjs.com/package/@milkdown/crepe) | Ready-to-use editor with toolbar, slash menu, tables, LaTeX and more. Start here |
-| [@milkdown/kit](https://www.npmjs.com/package/@milkdown/kit)     | An all-in-one package that re-exports core, presets, plugins and components      |
-| [@milkdown/react](https://www.npmjs.com/package/@milkdown/react) | React integration                                                                |
-| [@milkdown/vue](https://www.npmjs.com/package/@milkdown/vue)     | Vue integration                                                                  |
-
-### Core
-
-| name                                                                       | description                                                                |
-| :------------------------------------------------------------------------- | :------------------------------------------------------------------------- |
-| [@milkdown/core](https://www.npmjs.com/package/@milkdown/core)             | The editor kernel                                                          |
-| [@milkdown/components](https://www.npmjs.com/package/@milkdown/components) | Prebuilt UI components: code block, image block, link tooltip, table, etc. |
-| [@milkdown/theme-nord](https://www.npmjs.com/package/@milkdown/theme-nord) | A [Nord](https://www.nordtheme.com/) theme                                 |
-
-### Presets & Plugins
-
-| name                                                                                     | description                                                                    |
-| :--------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------- |
-| [@milkdown/preset-commonmark](https://www.npmjs.com/package/@milkdown/preset-commonmark) | Adds [CommonMark](https://commonmark.org/) syntax support                      |
-| [@milkdown/preset-gfm](https://www.npmjs.com/package/@milkdown/preset-gfm)               | Adds [GFM](https://github.github.com/gfm/) syntax support                      |
-| [@milkdown/plugin-history](https://www.npmjs.com/package/@milkdown/plugin-history)       | Undo & redo                                                                    |
-| [@milkdown/plugin-clipboard](https://www.npmjs.com/package/@milkdown/plugin-clipboard)   | Markdown copy & paste                                                          |
-| [@milkdown/plugin-listener](https://www.npmjs.com/package/@milkdown/plugin-listener)     | Listen to editor events such as `markdownUpdated`                              |
-| [@milkdown/plugin-collab](https://www.npmjs.com/package/@milkdown/plugin-collab)         | Real-time collaborative editing with [Yjs](https://yjs.dev/)                   |
-| [@milkdown/plugin-streaming](https://www.npmjs.com/package/@milkdown/plugin-streaming)   | Streams AI-generated Markdown into the document chunk by chunk                 |
-| [@milkdown/plugin-diff](https://www.npmjs.com/package/@milkdown/plugin-diff)             | Diff review: compare two documents and accept or reject changes chunk by chunk |
-| [@milkdown/plugin-block](https://www.npmjs.com/package/@milkdown/plugin-block)           | Block handle for dragging and operating on blocks                              |
-| [@milkdown/plugin-slash](https://www.npmjs.com/package/@milkdown/plugin-slash)           | Slash command menus                                                            |
-| [@milkdown/plugin-tooltip](https://www.npmjs.com/package/@milkdown/plugin-tooltip)       | Tooltips, e.g. a toolbar on text selection                                     |
-| [@milkdown/plugin-automd](https://www.npmjs.com/package/@milkdown/plugin-automd)         | Turns inline Markdown syntax into formatting as you type                       |
-| [@milkdown/plugin-highlight](https://www.npmjs.com/package/@milkdown/plugin-highlight)   | Code block highlighting with Shiki, lowlight, refractor or sugar-high          |
-| [@milkdown/plugin-prism](https://www.npmjs.com/package/@milkdown/plugin-prism)           | Code block highlighting with [Prism](https://prismjs.com/)                     |
-| [@milkdown/plugin-cursor](https://www.npmjs.com/package/@milkdown/plugin-cursor)         | Drop cursor & gap cursor                                                       |
-| [@milkdown/plugin-trailing](https://www.npmjs.com/package/@milkdown/plugin-trailing)     | Keeps an empty paragraph at the end of the document                            |
-| [@milkdown/plugin-emoji](https://www.npmjs.com/package/@milkdown/plugin-emoji)           | Emoji support                                                                  |
-| [@milkdown/plugin-indent](https://www.npmjs.com/package/@milkdown/plugin-indent)         | Tab indentation                                                                |
-| [@milkdown/plugin-upload](https://www.npmjs.com/package/@milkdown/plugin-upload)         | Drop & upload files                                                            |
+For all official packages, see the [Milkdown monorepo](https://github.com/Milkdown/milkdown/tree/main/packages) and the [docs](https://milkdown.dev).
 
 ## Who's Using Milkdown
 
