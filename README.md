@@ -24,6 +24,12 @@
   <a href="#marginnote"><img src="assets/logos/marginnote.svg" alt="MarginNote" height="32"></a>
 </p>
 
+<p align="center">
+  <a href="#kentico"><img src="assets/logos/kentico.svg" alt="Kentico" height="36"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="#cloudreve"><img src="assets/logos/cloudreve.svg" alt="Cloudreve" height="36"></a>
+</p>
+
 ## Contents
 
 - [Getting Started](#getting-started)
@@ -60,6 +66,10 @@ For all official packages, see the [Milkdown monorepo](https://github.com/Milkdo
   - [Teable](https://github.com/teableio/teable) - AI spreadsheet for business, and a no-code Airtable alternative built on Postgres. Long text fields are edited with Milkdown.
 - <a name="marginnote"></a>**MarginNote**
   - [MarginNote-Milkdown](https://github.com/marginnoteapp/milkdown) - The official Markdown editor of [MarginNote](https://www.marginnote.com/), an e-reader for studying and digesting books.
+- <a name="kentico"></a>**Kentico**
+  - [Kentico Community Portal](https://github.com/Kentico/community-portal) - The source code of the [community site](https://community.kentico.com/) for Xperience by Kentico. Members write Q&A posts with Crepe, and editors use it in the Markdown widget of the Page Builder.
+- <a name="cloudreve"></a>**Cloudreve**
+  - [Cloudreve](https://github.com/cloudreve/cloudreve) - A self-hosted file management and sharing system that supports multiple storage providers. Its [web frontend](https://github.com/cloudreve/frontend) uses Crepe to view and edit Markdown files.
 
 ### More Projects
 
