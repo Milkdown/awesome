@@ -28,6 +28,8 @@
   <a href="#kentico"><img src="assets/logos/kentico.svg" alt="Kentico" height="36"></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="#cloudreve"><img src="assets/logos/cloudreve.svg" alt="Cloudreve" height="36"></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="#every"><img src="assets/logos/every.svg" alt="Every" height="32"></a>
 </p>
 
 ## Contents
@@ -70,6 +72,9 @@ For all official packages, see the [Milkdown monorepo](https://github.com/Milkdo
   - [Kentico Community Portal](https://github.com/Kentico/community-portal) - The source code of the [community site](https://community.kentico.com/) for Xperience by Kentico. Members write Q&A posts with Crepe, and editors use it in the Markdown widget of the Page Builder.
 - <a name="cloudreve"></a>**Cloudreve**
   - [Cloudreve](https://github.com/cloudreve/cloudreve) - A self-hosted file management and sharing system that supports multiple storage providers. Its [web frontend](https://github.com/cloudreve/frontend) uses Crepe to view and edit Markdown files.
+- <a name="every"></a>**Every**
+  - [Proof SDK](https://github.com/EveryInc/proof-sdk) - The open-source collaborative editor behind [Proof](https://proofeditor.ai). It uses Milkdown in the editor and on the server.
+  - [Thinkroom](https://github.com/EveryInc/thinkroom) - A workspace where people review the work of AI agents. Its collaborative editor is built with Milkdown.
 
 ### More Projects
 
@@ -111,8 +116,6 @@ For all official packages, see the [Milkdown monorepo](https://github.com/Milkdo
 - [standardnotes-milkdown](https://github.com/chuangzhu/standardnotes-milkdown) - A community Milkdown editor for [Standard Notes](https://standardnotes.com/).
 - [Doclea](https://github.com/FalkZ/doclea) - An online document editor.
 - [Markdific](https://markdific.com/) - A desktop Markdown viewer and editor for macOS, Windows and Linux. The editor is built with Milkdown.
-- [Proof SDK](https://github.com/EveryInc/proof-sdk) - The open-source collaborative editor behind [Proof](https://proofeditor.ai), from Every. It uses Milkdown in the editor and on the server.
-- [Thinkroom](https://github.com/EveryInc/thinkroom) - A workspace from Every where people review the work of AI agents. Its collaborative editor is built with Milkdown.
 - [deepin-editor](https://github.com/linuxdeepin/deepin-editor) - The text editor of the deepin desktop. Its Markdown preview is rendered with Milkdown.
 
 #### Other
