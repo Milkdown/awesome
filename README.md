@@ -67,6 +67,31 @@ For all official packages, see the [Milkdown monorepo](https://github.com/Milkdo
 
 - [TagSpaces](https://www.tagspaces.org/) - An offline, open-source file manager with tagging. Uses Milkdown to edit Markdown files.
 - [ezone](https://ezone.work/) - 一站式云原生企业研发协同与效能平台 (an all-in-one, cloud-native R&D collaboration platform).
+- [Eigenfocus](https://github.com/Eigenfocus/eigenfocus) - A self-hosted project management and time tracking app. Issue descriptions are edited with Milkdown.
+- [AI Data Grid](https://github.com/specstoryai/ai-data-grid) - A canvas-based React data grid from SpecStory. The editor and viewer of its article cell are built on Milkdown.
+
+#### AI & Agents
+
+- [MineContext](https://github.com/volcengine/MineContext) - A context-aware AI partner from Volcengine. Documents in its vault are edited with Crepe.
+- [Executor](https://github.com/UsefulSoftwareCo/executor) - An integration layer for AI agents. Skills are edited with Milkdown in its dashboard.
+- [Obot](https://github.com/obot-platform/obot) - An AI governance platform. Its admin UI uses Crepe to preview skills.
+- [Packmind](https://github.com/PackmindHub/packmind) - Turns an engineering playbook into context and guardrails for AI. Standards and commands are edited with Milkdown.
+- [Staged](https://github.com/block/builderbot/tree/main/apps/staged) - A desktop app from Block to review git changes and run AI coding sessions. Notes are written with Crepe.
+- [AgentScope Desktop](https://github.com/agentscope-ai/agentscope-typescript/tree/main/apps/desktop) - The desktop app in the AgentScope TypeScript repository. Its document editor is built with Crepe.
+
+#### Developer Tools
+
+- [Yakit](https://github.com/yaklang/yakit) - An all-in-one cyber security platform. Its notepad is built with Milkdown, and online notes support collaborative editing.
+- [Monoscope](https://github.com/monoscope-tech/monoscope) - An observability platform for logs, traces and metrics. Its wiki editor is built with Crepe.
+- [Traceway](https://github.com/tracewayapp/traceway) - An open-source observability tool. Post-mortems are written with Crepe.
+
+#### Public Sector, Education & Research
+
+- [data.gouv.fr](https://github.com/datagouv/cdata) - The frontend of the French open data platform. Descriptions of datasets, APIs and organizations are edited with Milkdown.
+- [Lutece](https://github.com/lutece-platform/lutece-core) - An open-source portal platform from the City of Paris. Its back office includes an editor built with Crepe.
+- [Styrbord](https://github.com/Kystverket/styrbord) - The React component library of the Norwegian Coastal Administration. Its rich text area is built on Milkdown.
+- [OpenOlat](https://github.com/OpenOLAT/OpenOLAT) - A learning management system. Its Markdown editor is built on Milkdown.
+- [Dryad](https://github.com/datadryad/dryad-app) - A platform to publish and curate research data. README files and dataset descriptions are edited with Milkdown.
 
 #### Markdown Editors & Note-Taking
 
@@ -76,11 +101,15 @@ For all official packages, see the [Milkdown monorepo](https://github.com/Milkdo
 - [standardnotes-milkdown](https://github.com/chuangzhu/standardnotes-milkdown) - A community Milkdown editor for [Standard Notes](https://standardnotes.com/).
 - [Doclea](https://github.com/FalkZ/doclea) - An online document editor.
 - [Markdific](https://markdific.com/) - A desktop Markdown viewer and editor for macOS, Windows and Linux. The editor is built with Milkdown.
+- [Proof SDK](https://github.com/EveryInc/proof-sdk) - The open-source collaborative editor behind [Proof](https://proofeditor.ai), from Every. It uses Milkdown in the editor and on the server.
+- [Thinkroom](https://github.com/EveryInc/thinkroom) - A workspace from Every where people review the work of AI agents. Its collaborative editor is built with Milkdown.
+- [deepin-editor](https://github.com/linuxdeepin/deepin-editor) - The text editor of the deepin desktop. Its Markdown preview is rendered with Milkdown.
 
 #### Other
 
 - [typelog](https://typelog.dev) - A microblogging platform for developers. Posts and comments are written with Milkdown.
 - [Howdz Dashboard](https://github.com/leon-kfd/Dashboard) - A browser start page built from configurable components.
+- [Primal](https://github.com/PrimalHQ/primal-web-app) - A web client for Nostr. Long-form articles are rendered with Milkdown.
 - [vite-plugin-book](https://github.com/Saul-Mirone/vite-plugin-book) - A Vite plugin that generates and manages documentation websites. _(archived)_
 
 ## Community Plugins & Integrations
