@@ -75,6 +75,7 @@ For all official packages, see the [Milkdown monorepo](https://github.com/Milkdo
 - [type.](https://type.qurle.net) ([repo](https://github.com/qurle/type)) - A local-first zen editor with import, export and publishing.
 - [standardnotes-milkdown](https://github.com/chuangzhu/standardnotes-milkdown) - A community Milkdown editor for [Standard Notes](https://standardnotes.com/).
 - [Doclea](https://github.com/FalkZ/doclea) - An online document editor.
+- [Markdific](https://markdific.com/) - A desktop Markdown viewer and editor for macOS, Windows and Linux. The editor is built with Milkdown.
 
 #### Other
 
